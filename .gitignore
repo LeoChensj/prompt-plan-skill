@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# WorkBuddy 项目数据（勿删本地目录，仅不入库）
+.workbuddy/
+
+# obsidian 项目数据（勿删本地目录，仅不入库）
+.obsidian/
